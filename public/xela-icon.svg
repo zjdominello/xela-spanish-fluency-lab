@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="96" fill="#12323f"/>
+<circle cx="256" cy="256" r="160" fill="#1f6f8b"/>
+<path d="M151 315c70-8 102-48 121-126 38 58 74 86 119 96-68 21-119 53-157 103-18-32-43-55-83-73z" fill="#f5dca4"/>
+<text x="256" y="438" fill="#fff" font-family="Arial" font-size="42" text-anchor="middle" font-weight="700">XELA</text>
+</svg>

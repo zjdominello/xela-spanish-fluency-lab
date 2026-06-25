@@ -1,0 +1,5 @@
+import AppHeader from '@/components/AppHeader';
+import WeeklyReviewButton from '@/components/WeeklyReviewButton';
+import {createServerSupabase} from '@/lib/supabase-server';
+import {redirect} from 'next/navigation';
+export default async function WeeklyReviewPage(){const supabase=await createServerSupabase();const {data:sessionData}=await supabase.auth.getSession();if(!sessionData.session)redirect('/');const {data:reviews}=await supabase.from('weekly_reviews').select('*').eq('user_id',sessionData.session.user.id).order('created_at',{ascending:false}).limit(8);return <><AppHeader/><main className="wrap"><div className="grid"><WeeklyReviewButton/><section className="card"><h2>Past Weekly Reviews</h2>{(!reviews||reviews.length===0)&&<p className="small">No weekly reviews yet.</p>}{reviews?.map(r=><div className="gold" key={r.id}><strong>{r.week_start} → {r.week_end}</strong><p>{r.summary}</p><div>{r.priority_skills?.map((s:string)=><span className="pill" key={s}>{s}</span>)}</div></div>)}</section></div></main></>}

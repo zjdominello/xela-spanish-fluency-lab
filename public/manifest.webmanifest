@@ -1,0 +1,9 @@
+{
+  "name": "Xela Spanish Adaptive App",
+  "short_name": "Xela Spanish",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#eef8fb",
+  "theme_color": "#1f6f8b",
+  "description": "Adaptive Spanish practice from The Xela Spanish Manual."
+}
